@@ -7,7 +7,7 @@ Ich brauche eine einfache Möglichkeit, eingehende Uploads asynchron zu verarbei
 **Decision**:  
 Implementierung eines **Node Polling Worker** mit einfachem Polling-Loop.  
 
-**Consequences**:  
+**Pros/Cons**:  
 ✔️ Sehr einfach umzusetzen.  
 ✔️ Gut geeignet für Prototyp.  
 ❌ Weniger effizient und skalierbar als Queue-Lösungen.  
