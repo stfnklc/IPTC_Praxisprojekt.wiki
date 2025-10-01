@@ -7,7 +7,7 @@ Ein schnelles Frontend-Setup für eine Single Page App.
 **Decision**:  
 Ich verwende **Vite + React + TypeScript**.  
 
-**Consequences**:  
+**Pros/Cons**:  
 ✔️ Schnelle Developer Experience durch Vite.  
 ✔️ React mit TS gut unterstützt.  
 ❌ Lock-in auf React.  
