@@ -7,7 +7,7 @@ Ich brauche eine einfache Möglichkeit, hochgeladene Bilder zu speichern.
 **Decision**:  
 Speicherung der Dateien erfolgt im **lokalen Dateisystem (`./storage/images`)**.  
 
-**Consequences**:  
+**Pros/Cons**:  
 ✔️ Sehr einfacher Setup.  
 ✔️ Keine externe Abhängigkeit.  
 ❌ Nicht skalierbar / nicht production-ready.  
