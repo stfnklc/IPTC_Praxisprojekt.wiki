@@ -1,4 +1,4 @@
-# ADR 5 — Frontend: Vite + React + TypeScript
+# ADR 5 - Frontend: Vite + React + TypeScript
 
 **Status**: Accepted  
 **Context**:  
