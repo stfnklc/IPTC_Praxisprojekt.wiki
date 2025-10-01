@@ -1,4 +1,4 @@
-# ADR 3 — Metadata Tool: exiftool
+# ADR 3 - Metadata Tool: exiftool
 
 **Status**: Accepted  
 **Context**:  
@@ -8,9 +8,9 @@ Metadaten (IPTC/XMP/EXIF) müssen zuverlässig ausgelesen und bearbeitet werden 
 Wir verwenden **exiftool** (CLI oder exiftool-vendored).  
 
 **Consequences**:  
-:heavy_check_mark: Beste Coverage für IPTC/XMP/EXIF.  
-:heavy_check_mark: CLI einfach integrierbar.  
-:x: Externe Abhängigkeit (Binary).  
+✔️  Beste Coverage für IPTC/XMP/EXIF.  
+✔️  CLI einfach integrierbar.  
+❌  Externe Abhängigkeit (Binary).  
 
 **Alternatives**:  
 - **pure JS libraries (piexifjs, exif-reader)** - leichter, aber eingeschränkte Unterstützung.  
@@ -19,4 +19,4 @@ Wir verwenden **exiftool** (CLI oder exiftool-vendored).
 
 ---
 
-[:arrow_left: Zurück zur Übersicht](Home)
+[⬅️  Zurück zur Übersicht](Home)
