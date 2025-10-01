@@ -11,4 +11,5 @@ Dieses Wiki dokumentiert die Architekturentscheidungen für das Projekt anhand d
 - [ADR 5 - Frontend: Vite + React + TypeScript](ADR-5-Frontend)
 - [ADR 6 - Storage: lokales Dateisystem](ADR-6-Storage)
 - [ADR 7 - Übersetzung: DeepL Free API](ADR-7-Translation)
+- [Quellen](Literaturverzeichnis)
 
