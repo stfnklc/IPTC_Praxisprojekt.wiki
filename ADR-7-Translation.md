@@ -7,7 +7,7 @@ Ich benötige eine kostenlose Übersetzungs-API mit hoher Qualität für den Pro
 **Decision**:  
 Ich verwende die **DeepL Free API**.  
 
-**Consequences**:  
+**Pros/Cons**:  
 ✔️ Sehr gute Übersetzungsqualität.  
 ✔️ Einfach integrierbar.  
 ❌ Eher für europäische Sprachen gut/ schlecht bei "exotischen" Sprachen.  
