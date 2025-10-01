@@ -7,7 +7,7 @@ Eine schnelle, einfache Datenbanklösung für den Prototyp mit gutem TypeScript-
 **Decision**:  
 Ich verwende **Prisma** als ORM und **SQLite** als Datenbank im Dev/Prototype-Setup.  
 
-**Consequences**:  
+**Pros/Cons**:  
 ✔️ Sehr gute Developer Experience mit Prisma in TypeScript.  
 ✔️ SQLite einfach lokal verwendbar, minimaler Setup.  
 ❌ SQLite nicht production-ready für große Workloads.  
