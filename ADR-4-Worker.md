@@ -1,4 +1,4 @@
-# ADR 4 — Worker: Node Polling Worker
+# ADR 4 - Worker: Node Polling Worker
 
 **Status**: Accepted  
 **Context**:  
@@ -13,9 +13,9 @@ Implementierung eines **Node Polling Worker** mit einfachem Polling-Loop.
 ❌ Weniger effizient und skalierbar als Queue-Lösungen.  
 
 **Alternatives**:  
-- **Queue + Redis + BullMQ** — robust mit Retry/Backoff, besser für Produktion.  
-- **Event-driven (DB triggers / Kafka)** — zu komplex für Prototyp.  
-- **Child-process pro Upload** — sofortiger Trigger, aber weniger resilient.  
+- **Queue + Redis + BullMQ** - robust mit Retry/Backoff, besser für Produktion.  
+- **Event-driven (DB triggers / Kafka)** - zu komplex für Prototyp.  
+- **Child-process pro Upload** - sofortiger Trigger, aber weniger resilient.  
 
 ---
 
