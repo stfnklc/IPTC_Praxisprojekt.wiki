@@ -19,4 +19,4 @@ Ich verwende **Prisma** als ORM und **SQLite** als Datenbank im Dev/Prototype-Se
 
 ---
 
-[⬅️ Zurück zur Übersicht](Architekturentscheidungen)
+[⬅️ Zurück zur Übersicht](Home)
