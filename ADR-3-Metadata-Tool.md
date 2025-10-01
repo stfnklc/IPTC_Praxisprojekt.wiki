@@ -7,7 +7,7 @@ Metadaten (IPTC/XMP/EXIF) müssen zuverlässig ausgelesen und bearbeitet werden 
 **Decision**:  
 Wir verwenden **exiftool** (CLI oder exiftool-vendored).  
 
-**Consequences**:  
+**Pros/Cons**:  
 ✔️  Beste Coverage für IPTC/XMP/EXIF.  
 ✔️  CLI einfach integrierbar.  
 ❌  Externe Abhängigkeit (Binary).  
