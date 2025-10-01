@@ -7,7 +7,7 @@ Es wird ein performantes, typensicheres Backend für den Prototyp benötigz. Nod
 **Decision**:  
 Ich verwende **Node.js + TypeScript + Fastify** als Backend-Framework.  
 
-**Consequences**:  
+**Pros/Cons**:  
 ✔️ Gute TypeScript-Integration, hohe Performance, moderne API.  
 ✔️ Bleibt im „JavaScript end-to-end“-Ansatz.  
 ❌ Etwas kleinere Community als Express.  
