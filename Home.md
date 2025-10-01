@@ -1,6 +1,6 @@
 # Architekturentscheidungen (ADR)
 
-Dieses Wiki dokumentiert die Architekturentscheidungen für das Projekt anhand des [MADR light Templates](https://adr.github.io/).
+Dieses Wiki dokumentiert die Architekturentscheidungen für das Projekt anhand des [MADR light Templates](https://www.ozimmer.ch/practices/2022/11/22/MADRTemplatePrimer.html).
 
 ## Übersicht
 
